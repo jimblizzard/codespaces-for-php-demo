@@ -55,31 +55,31 @@
           <a class="nav-link" href="index.html">Home</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="about.php">About</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="services.php">Services</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="blog.html">Blog</a>
+          <a class="nav-link" href="blog.php">Blog</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="portfolio.html">Portfolio</a>
+          <a class="nav-link" href="portfolio.php">Portfolio</a>
         </li>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Pages</a>
           <div class="dropdown-menu">
-            <a class="dropdown-item" href="team.html">Team</a>
-            <a class="dropdown-item" href="team-single.html">Team Details</a>
-            <a class="dropdown-item" href="career.html">Career</a>
+            <a class="dropdown-item" href="team.php">Team</a>
+            <a class="dropdown-item" href="team-single.php">Team Details</a>
+            <a class="dropdown-item" href="career.php">Career</a>
             <a class="dropdown-item" href="career-single.html">Career Details</a>
-            <a class="dropdown-item" href="blog-single.html">Blog Details</a>
-            <a class="dropdown-item" href="pricing.html">Pricing</a></a>
-            <a class="dropdown-item" href="faqs.html">FAQ's</a>
+            <a class="dropdown-item" href="blog-single.php">Blog Details</a>
+            <a class="dropdown-item" href="pricing.php">Pricing</a></a>
+            <a class="dropdown-item" href="faqs.php">FAQ's</a>
           </div>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="nav-link" href="contact.php">Contact</a>
         </li>
       </ul>
     </div>
@@ -91,102 +91,75 @@
   <div class="container">
     <div class="row">
       <div class="col-12 text-center">
-        <h1 class="display-1 text-white font-weight-bold font-primary">Portfolio</h1>
+        <h1 class="display-1 text-white font-weight-bold font-primary">Our Pricing</h1>
       </div>
     </div>
   </div>
 </section>
 <!-- /page-title -->
 
-<!-- project -->
-<section>
-  <div class="container-fluid px-0">
-    <div class="row no-gutters shuffle-wrapper">
-      <div class="col-lg-4 col-md-6 shuffle-item">
-        <div class="project-item">
-          <img src="images/project/project-1.jpg" alt="project-image" class="img-fluid w-100">
-          <div class="project-hover bg-secondary px-4 py-3">
-            <a href="#" class="text-white h4">Project title</a>
-            <a href="#"><i class="ti-link icon-xs text-white"></i></a>
+<!-- pricing -->
+<section class="section pb-0">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
+        <div class="card bottom-shape bg-secondary pt-4 pb-5">
+          <div class="card-body text-center">
+            <h4 class="text-white">Basic</h4>
+            <p class="text-light mb-4">Besic and simple website</p>
+            <p class="text-white mb-4">$ <span class="display-3 font-weight-bold vertical-align-middle">30</span></p>
+            <ul class="list-unstyled mb-5">
+              <li class="text-white mb-3">Mobile-Optimized Website</li>
+              <li class="text-white mb-3">Powerful Website Metrics</li>
+              <li class="text-white mb-3">Free Custom Domain</li>
+              <li class="text-white mb-3">24/7 Customer Support</li>
+              <li class="text-white mb-3">Fully Integrated E-Cormmerce</li>
+              <li class="text-white mb-3">Sell unlimited Product</li>
+            </ul>
+            <a href="#" class="btn btn-outline-light">Try it now</a>
           </div>
         </div>
       </div>
-      <div class="col-lg-4 col-md-6 shuffle-item">
-        <div class="project-item">
-          <img src="images/project/project-2.jpg" alt="project-image" class="img-fluid w-100">
-          <div class="project-hover bg-secondary px-4 py-3">
-            <a href="#" class="text-white h4">Project title</a>
-            <a href="#"><i class="ti-link icon-xs text-white"></i></a>
+      <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
+        <div class="card bottom-shape bg-secondary pt-4 pb-5">
+          <div class="card-body text-center">
+            <h4 class="text-white">Basic</h4>
+            <p class="text-light mb-4">Besic and simple website</p>
+            <p class="text-white mb-4">$ <span class="display-3 font-weight-bold vertical-align-middle">30</span></p>
+            <ul class="list-unstyled mb-5">
+              <li class="text-white mb-3">Mobile-Optimized Website</li>
+              <li class="text-white mb-3">Powerful Website Metrics</li>
+              <li class="text-white mb-3">Free Custom Domain</li>
+              <li class="text-white mb-3">24/7 Customer Support</li>
+              <li class="text-white mb-3">Fully Integrated E-Cormmerce</li>
+              <li class="text-white mb-3">Sell unlimited Product</li>
+            </ul>
+            <a href="#" class="btn btn-outline-light">Try it now</a>
           </div>
         </div>
       </div>
-      <div class="col-lg-4 col-md-6 shuffle-item">
-        <div class="project-item">
-          <img src="images/project/project-3.jpg" alt="project-image" class="img-fluid w-100">
-          <div class="project-hover bg-secondary px-4 py-3">
-            <a href="#" class="text-white h4">Project title</a>
-            <a href="#"><i class="ti-link icon-xs text-white"></i></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-4 col-md-6 shuffle-item">
-        <div class="project-item">
-          <img src="images/project/project-4.jpg" alt="project-image" class="img-fluid w-100">
-          <div class="project-hover bg-secondary px-4 py-3">
-            <a href="#" class="text-white h4">Project title</a>
-            <a href="#"><i class="ti-link icon-xs text-white"></i></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-4 col-md-6 shuffle-item">
-        <div class="project-item">
-          <img src="images/project/project-5.jpg" alt="project-image" class="img-fluid w-100">
-          <div class="project-hover bg-secondary px-4 py-3">
-            <a href="#" class="text-white h4">Project title</a>
-            <a href="#"><i class="ti-link icon-xs text-white"></i></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-8 shuffle-item">
-        <div class="project-item">
-          <img src="images/project/project-6.jpg" alt="project-image" class="img-fluid w-100">
-          <div class="project-hover bg-secondary px-4 py-3">
-            <a href="#" class="text-white h4">Project title</a>
-            <a href="#"><i class="ti-link icon-xs text-white"></i></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-4 col-md-6 shuffle-item">
-        <div class="project-item">
-          <img src="images/project/project-7.jpg" alt="project-image" class="img-fluid w-100">
-          <div class="project-hover bg-secondary px-4 py-3">
-            <a href="#" class="text-white h4">Project title</a>
-            <a href="#"><i class="ti-link icon-xs text-white"></i></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-4 col-md-6 shuffle-item">
-        <div class="project-item">
-          <img src="images/project/project-1.jpg" alt="project-image" class="img-fluid w-100">
-          <div class="project-hover bg-secondary px-4 py-3">
-            <a href="#" class="text-white h4">Project title</a>
-            <a href="#"><i class="ti-link icon-xs text-white"></i></a>
-          </div>
-        </div>
-      </div>
-      <div class="col-lg-4 col-md-6 shuffle-item">
-        <div class="project-item">
-          <img src="images/project/project-3.jpg" alt="project-image" class="img-fluid w-100">
-          <div class="project-hover bg-secondary px-4 py-3">
-            <a href="#" class="text-white h4">Project title</a>
-            <a href="#"><i class="ti-link icon-xs text-white"></i></a>
+      <div class="col-lg-4 col-sm-6 mb-4 mb-lg-0">
+        <div class="card bottom-shape bg-secondary pt-4 pb-5">
+          <div class="card-body text-center">
+            <h4 class="text-white">Basic</h4>
+            <p class="text-light mb-4">Besic and simple website</p>
+            <p class="text-white mb-4">$ <span class="display-3 font-weight-bold vertical-align-middle">30</span></p>
+            <ul class="list-unstyled mb-5">
+              <li class="text-white mb-3">Mobile-Optimized Website</li>
+              <li class="text-white mb-3">Powerful Website Metrics</li>
+              <li class="text-white mb-3">Free Custom Domain</li>
+              <li class="text-white mb-3">24/7 Customer Support</li>
+              <li class="text-white mb-3">Fully Integrated E-Cormmerce</li>
+              <li class="text-white mb-3">Sell unlimited Product</li>
+            </ul>
+            <a href="#" class="btn btn-outline-light">Try it now</a>
           </div>
         </div>
       </div>
     </div>
   </div>
 </section>
-<!-- /project -->
+<!-- /pricing -->
 
 <!-- call to action -->
 <section class="section pb-0">
@@ -195,7 +168,7 @@
     <div class="col-lg-8 offset-lg-1">
       <h2 class="text-gradient-primary">Let's Start With Us!</h2>
       <p class="h4 font-weight-bold text-white mb-4">Lorem ipsum dolor sit amet, magna habemus ius ad</p>
-      <a href="contact.html" class="btn btn-lg btn-primary">Let’s talk</a>
+      <a href="contact.php" class="btn btn-lg btn-primary">Let’s talk</a>
     </div>
   </div>
 </div>

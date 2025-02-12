@@ -55,31 +55,31 @@
           <a class="nav-link" href="index.html">Home</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="about.html">About</a>
+          <a class="nav-link" href="about.php">About</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="services.html">Services</a>
+          <a class="nav-link" href="services.php">Services</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="blog.html">Blog</a>
+          <a class="nav-link" href="blog.php">Blog</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="portfolio.html">Portfolio</a>
+          <a class="nav-link" href="portfolio.php">Portfolio</a>
         </li>
         <li class="nav-item dropdown">
           <a class="nav-link dropdown-toggle" href="#" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Pages</a>
           <div class="dropdown-menu">
-            <a class="dropdown-item" href="team.html">Team</a>
-            <a class="dropdown-item" href="team-single.html">Team Details</a>
-            <a class="dropdown-item" href="career.html">Career</a>
+            <a class="dropdown-item" href="team.php">Team</a>
+            <a class="dropdown-item" href="team-single.php">Team Details</a>
+            <a class="dropdown-item" href="career.php">Career</a>
             <a class="dropdown-item" href="career-single.html">Career Details</a>
-            <a class="dropdown-item" href="blog-single.html">Blog Details</a>
-            <a class="dropdown-item" href="pricing.html">Pricing</a></a>
-            <a class="dropdown-item" href="faqs.html">FAQ's</a>
+            <a class="dropdown-item" href="blog-single.php">Blog Details</a>
+            <a class="dropdown-item" href="pricing.php">Pricing</a></a>
+            <a class="dropdown-item" href="faqs.php">FAQ's</a>
           </div>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="contact.html">Contact</a>
+          <a class="nav-link" href="contact.php">Contact</a>
         </li>
       </ul>
     </div>
@@ -91,70 +91,68 @@
   <div class="container">
     <div class="row">
       <div class="col-12 text-center">
-        <h1 class="display-1 text-white font-weight-bold font-primary">Career Details</h1>
+        <h1 class="display-1 text-white font-weight-bold font-primary">Career</h1>
       </div>
     </div>
   </div>
 </section>
 <!-- /page-title -->
 
-<section class="section section-lg-bottom">
+<section class="section bg-light">
   <div class="container">
-    <div class="row justify-content-between">
-      <div class="col-lg-7 order-2 order-lg-1">
-        <h3 class="mb-3">Jobs Description</h3>
-        <p class="mb-5">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut
-          labore
-          et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-          aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse
-          cillum dolore eu fugiat nulla pariatur.
-          <br><br>
-          Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum
-          sed ut perspiciatis unde.</p>
-        <h5 class="">Responsibilities:</h5>
-        <p class="pb-3">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim
-          id est laborum sed ut perspiciatis unde.</p>
-        <ul class="list-styled style-check mb-5">
-          <li class="mb-3">Talking with clients or account managers to discuss the business objectives and requirements
-            of the job;</li>
-          <li class="mb-3">Estimating the time required to complete the work and providing quotes for clients;</li>
-          <li class="mb-3">Developing design briefs that suit the client's purpose;</li>
-          <li class="mb-3">Thinking creatively to produce new ideas, concepts and developing interactive design;</li>
-          <li class="mb-3">Presenting finalized ideas and concepts to clients or account managers;</li>
-        </ul>
-
-        <h5 class="">Requirements:</h5>
-        <p class="pb-3">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim
-          id est laborum sed ut perspiciatis unde.</p>
-        <ul class="list-styled style-check mb-5">
-          <li class="mb-3">Talking with clients or account managers to discuss the business objectives and requirements
-            of the job;</li>
-          <li class="mb-3">Estimating the time required to complete the work and providing quotes for clients;</li>
-          <li class="mb-3">Developing design briefs that suit the client's purpose;</li>
-          <li class="mb-3">Thinking creatively to produce new ideas, concepts and developing interactive design;</li>
-          <li class="mb-3">Presenting finalized ideas and concepts to clients or account managers;</li>
-        </ul>
+    <div class="row">
+      <div class="col-12 bg-white p-4 mb-3">
+        <div class="media align-items-center flex-column flex-sm-row">
+          <div class="media-body text-center text-sm-left mb-4 mb-sm-0">
+            <h4 class="text-secondary">Revenue & Pricing Analyst</h4>
+            <p class="mb-0">Melbourne HQ</p>
+          </div>
+          <a href="career-details.php" class="btn btn-outline-primary">Apply Now</a>
+        </div>
       </div>
-
-      <div class="col-lg-4 order-1 order-lg-2 mb-5 mb-lg-0">
-        <div class="p-5 rounded border sticky-top top-100">
-          <h5 class="text-dark">Job Details</h5>
-          <p class="border-bottom pb-4">Lorem ipsum dolor sit amet consectetur elit sed do eiusmod tempor</p>
-          <ul class="list-unstyled border-bottom mb-4">
-            <li class="mb-4">
-              <h6 class="text-secondary">Location</h6>
-              <p>London, United Kingdom</p>
-            </li>
-            <li class="mb-4">
-              <h6 class="text-secondary">Job Type</h6>
-              <p>Full time</p>
-            </li>
-            <li class="mb-4">
-              <h6 class="text-secondary">Date Posted</h6>
-              <p>3 days ago</p>
-            </li>
-          </ul>
-          <a href="#" class="btn btn-primary">Apply</a>
+      <div class="col-12 bg-white p-4 mb-3">
+        <div class="media align-items-center flex-column flex-sm-row">
+          <div class="media-body text-center text-sm-left mb-4 mb-sm-0">
+            <h4 class="text-secondary">Site Reliability Engineer</h4>
+            <p class="mb-0">Melbourne HQ</p>
+          </div>
+          <a href="career-details.php" class="btn btn-outline-primary">Apply Now</a>
+        </div>
+      </div>
+      <div class="col-12 bg-white p-4 mb-3">
+        <div class="media align-items-center flex-column flex-sm-row">
+          <div class="media-body text-center text-sm-left mb-4 mb-sm-0">
+            <h4 class="text-secondary">Product Analyst</h4>
+            <p class="mb-0">Melbourne HQ</p>
+          </div>
+          <a href="career-details.php" class="btn btn-outline-primary">Apply Now</a>
+        </div>
+      </div>
+      <div class="col-12 bg-white p-4 mb-3">
+        <div class="media align-items-center flex-column flex-sm-row">
+          <div class="media-body text-center text-sm-left mb-4 mb-sm-0">
+            <h4 class="text-secondary">Revenue & Pricing Analyst</h4>
+            <p class="mb-0">Melbourne HQ</p>
+          </div>
+          <a href="career-details.php" class="btn btn-outline-primary">Apply Now</a>
+        </div>
+      </div>
+      <div class="col-12 bg-white p-4 mb-3">
+        <div class="media align-items-center flex-column flex-sm-row">
+          <div class="media-body text-center text-sm-left mb-4 mb-sm-0">
+            <h4 class="text-secondary">Ruby Developer</h4>
+            <p class="mb-0">Melbourne HQ</p>
+          </div>
+          <a href="career-details.php" class="btn btn-outline-primary">Apply Now</a>
+        </div>
+      </div>
+      <div class="col-12 bg-white p-4 mb-3">
+        <div class="media align-items-center flex-column flex-sm-row">
+          <div class="media-body text-center text-sm-left mb-4 mb-sm-0">
+            <h4 class="text-secondary">Revenue & Pricing Analyst</h4>
+            <p class="mb-0">Melbourne HQ</p>
+          </div>
+          <a href="career-details.php" class="btn btn-outline-primary">Apply Now</a>
         </div>
       </div>
     </div>
