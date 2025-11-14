@@ -18,7 +18,8 @@ function sayHello($name) {
 	<body>
 		<?php 
 		
-		sayHello('remote world');
+		sayHello('hola');
+		
 			
 		phpinfo(); 
 			
